@@ -27,3 +27,6 @@ print(p.LpStatus[status])  # Displays the solution status
 print("x =", p.value(x))
 print("y =", p.value(y))
 print("Minimum cost =", p.value(Lp_prob.objective))
+
+#PuLP is a Python library used for modeling linear programming (LP) and integer linear programming (ILP) problems. It provides a simple, expressive way to define optimization problems and solve them with various solver
+
